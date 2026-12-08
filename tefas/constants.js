@@ -5,11 +5,12 @@ export const Urls = {
     price_url:              "/api/funds/fonFiyatBilgiGetir",
     type_url:               "/api/funds/fonTipiGetir",
     comparisons_url:        "/api/funds/fonProfilDtyGetir",
-    return_based_info_url:  "/api/funds/fonGetiriBazliBilgiGetir",
 
     // "Statistics" API Point
-    fund_list_url:          "/api/statistics/tefas/getFplFonList",
-    forex_list_url:         "/api/statistics/tefas/getFplDovizList/v2",
+    fund_list_url:           "/api/statistics/tefas/getFplFonList",
+    forex_list_url:          "/api/statistics/tefas/getFplDovizList/v2",
+    fund_based_volume_url:   "/api/statistics/tefas/getFplFonBazliIslemHacmi",
+    member_based_volume_url: "/api/statistics/tefas/getFplUyeBazliIslemHacmi"
 }
 
 export const header = new Headers({
